@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="testRunner" value="CHOOSE_PER_TEST" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="gradleJvm" value="#GRADLE_LOCAL_JAVA_HOME" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/sdk-api" />
+            <option value="$PROJECT_DIR$/sdk-common" />
+            <option value="$PROJECT_DIR$/sdk-core" />
+            <option value="$PROJECT_DIR$/sdk-demo-app" />
+            <option value="$PROJECT_DIR$/sdk-plugin-anr" />
+            <option value="$PROJECT_DIR$/sdk-plugin-crash" />
+            <option value="$PROJECT_DIR$/sdk-plugin-error" />
+            <option value="$PROJECT_DIR$/sdk-plugin-network" />
+            <option value="$PROJECT_DIR$/sdk-plugin-page" />
+            <option value="$PROJECT_DIR$/sdk-plugin-startup" />
+            <option value="$PROJECT_DIR$/sdk-storage" />
+            <option value="$PROJECT_DIR$/sdk-testing" />
+            <option value="$PROJECT_DIR$/sdk-transport" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>
